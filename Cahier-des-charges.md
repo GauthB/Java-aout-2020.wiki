@@ -27,5 +27,5 @@
 ### 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
 * Une interface qui résume toutes les informations qui apparaitront sur la facture ou le devis.
 
-6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
+### 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
 * Le document se génère en PDF et s'neregistre
