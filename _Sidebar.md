@@ -13,3 +13,5 @@ Gauthier Bohyn
 * [Tests unitaires](https://github.com/GauthB/Java-aout-2020/wiki/Tests-unitaires)
 * [Git](https://github.com/GauthB/Java-aout-2020/wiki/Git)
 * [Propreté du code](https://github.com/GauthB/Java-aout-2020/wiki/Propret%C3%A9-du-code)
+
+## Manuel d'installation
