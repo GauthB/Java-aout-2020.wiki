@@ -9,3 +9,4 @@ Gauthier Bohyn
 * [Interface graphique](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
 ## Implémentation et robustesse
+* [Gestion des erreurs](https://github.com/GauthB/Java-aout-2020/wiki/Gestion-des-erreurs)
