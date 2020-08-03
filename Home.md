@@ -5,7 +5,7 @@
 ## Application: générer son devis ou sa facture.
 
 En tant qu’indépendant étudiant, je tenais à réaliser un projet que je pouvais éventuellement utiliser par la suite.
-Après quelques réflections, je trouvais être utile de développer une application qui pouvait me faciliter la tâche et me faire gagner du temps lors de la rédaction de mes factures ou mes devis.
+Après quelques réflexions, je trouvais être utile de développer une application qui pouvait me faciliter la tâche et me faire gagner du temps lors de la rédaction de mes factures ou mes devis.
 
 Ce projet comportera à la création d’une application java qui permettra de créer les devis ou les factures pour une entreprise.
 Le client ne devra plus encoder et créer les tableaux dans Excel ou autres programmes.
