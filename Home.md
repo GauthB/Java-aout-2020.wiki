@@ -2,7 +2,7 @@
 
 
 
-## Application: générer son devis ou sa facture.
+## Application: Générer son devis ou sa facture.
 
 En tant qu’indépendant étudiant, je tenais à réaliser un projet que je pouvais éventuellement utiliser par la suite.
 Après quelques réflexions, je trouvais être utile de développer une application qui pouvait me faciliter la tâche et me faire gagner du temps lors de la rédaction de mes factures ou mes devis.
