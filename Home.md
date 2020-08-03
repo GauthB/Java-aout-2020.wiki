@@ -13,4 +13,4 @@ Le client ne devra plus encoder et créer les tableaux dans Excel ou autres prog
 Il lui sera demandé d’encoder les données du client ainsi que les données de la facture/devis. 
 Le programme générera automatiquement la facture ou le devis en pdf.
 
-Les clients seront enregistrés dans une base de données pour pouvoir à chaque fois récupérer les données et ne pas devoir à chaque fois les encoder.
+Les clients seront enregistrés dans une base de données pour pouvoir récupérer les données et ne pas devoir à chaque fois les encoder.
