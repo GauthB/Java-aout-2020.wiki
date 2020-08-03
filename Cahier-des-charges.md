@@ -11,11 +11,11 @@
 
 3. Si le client n’existe pas, il faut pouvoir ajouter un nouveau client à la base de données.
 * Formulaire pour pouvoir enregistrer un nouveau client avec les données utiles:
-* * Nom
-* * Adresse
-* * Numéro de TVA
-* * Mail
-* * Numéro de téléphone
+  * Nom
+  * Adresse
+  * Numéro de TVA
+  * Mail
+  * Numéro de téléphone
 
 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
