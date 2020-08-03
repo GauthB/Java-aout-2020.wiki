@@ -9,14 +9,23 @@
 * Un bouton pour pouvoir ajouter un client à la base de données si le client n'existe pas encore.
 * Si il clique sur un client dans la liste déroulante, il sera directement dirigé vers la page suivante.
 
-3. Si le client n’existe pas, il faut pouvoir ajouter un nouveau client à la base de données.
+### 3. Si le client n’existe pas, il faut pouvoir ajouter un nouveau client à la base de données.
 * Formulaire pour pouvoir enregistrer un nouveau client avec les données utiles:
   * Nom
   * Adresse
   * Numéro de TVA
   * Mail
   * Numéro de téléphone
+* Bouton enregistrer qui dirige automatiquement vers la liste déroulante qui est à jour avec le nouveau client.
 
-4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
-5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
+### 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
+* 3 champs:
+  * Quantité
+  * Commentaire
+  * Prix
+
+### 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
+* Une interface qui résume toutes les informations qui apparaitront sur la facture ou le devis.
+
 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
+* Le document se génère en PDF et s'neregistre
