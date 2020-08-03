@@ -21,3 +21,4 @@ Gauthier Bohyn
 * [Conclusion sur le résultat obtenu](https://github.com/GauthB/Java-aout-2020/wiki/Conclusion-sur-le-r%C3%A9sultat-obtenu)
 * [Conclusion sur vos apprentissages](https://github.com/GauthB/Java-aout-2020/wiki/Conclusion-sur-vos-apprentissages)
 * [Points forts et pistes d'amélioration](https://github.com/GauthB/Java-aout-2020/wiki/Points-forts-et-pistes-d'am%C3%A9lioration)
+* [Bonus](https://github.com/GauthB/Java-aout-2020/wiki/Bonus)
