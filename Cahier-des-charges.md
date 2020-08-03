@@ -1,4 +1,4 @@
-
+# User Stories
 
 ### 1. La première interface permet de sélectionner si il s'agit d'une facture ou d'un devis.
 * Interface de bienvenue 
@@ -7,8 +7,16 @@
 ### 2. Le client veut une interface pour pouvoir sélectionner un client existant .
 * Liste déroulante avec tous les clients qui existe dans la base de données.
 * Un bouton pour pouvoir ajouter un client à la base de données si le client n'existe pas encore.
+* Si il clique sur un client dans la liste déroulante, il sera directement dirigé vers la page suivante.
 
 3. Si le client n’existe pas, il faut pouvoir ajouter un nouveau client à la base de données.
+* Formulaire pour pouvoir enregistrer un nouveau client avec les données utiles:
+** Nom
+** Adresse
+** Numéro de TVA
+** Mail
+** Numéro de téléphone
+
 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
