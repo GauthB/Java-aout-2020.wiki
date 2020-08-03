@@ -1,7 +1,13 @@
 
 
-1. ### La première interface permet de sélectionner si il s'agit d'une facture ou d'un devis.
-2. Le client veut une interface pour pouvoir sélectionner un client existant .
+### 1. La première interface permet de sélectionner si il s'agit d'une facture ou d'un devis.
+* Interface de bienvenue 
+* Deux boutons (Devis/facture)
+
+### 2. Le client veut une interface pour pouvoir sélectionner un client existant .
+* Liste déroulante avec tous les clients qui existe dans la base de données.
+* Un bouton pour pouvoir ajouter un client à la base de données si le client n'existe pas encore.
+
 3. Si le client n’existe pas, il faut pouvoir ajouter un nouveau client à la base de données.
 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
