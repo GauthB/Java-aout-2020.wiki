@@ -4,3 +4,4 @@ Gauthier Bohyn
 * [Cahier des charges](https://github.com/GauthB/Java-aout-2020/wiki/Cahier-des-charges)
 * [Diagramme UML](https://github.com/GauthB/Java-aout-2020/wiki/Diagramme-de-classe-UML)
 * [Architecture MVC](https://github.com/GauthB/Java-aout-2020/wiki/Architecture-MVC)
+* [Collection](https://github.com/GauthB/Java-aout-2020/wiki/Collection)
