@@ -1,1 +1,5 @@
-...
+![Accueil](https://github.com/GauthB/Java-aout-2020/blob/master/Images/1.png)
+![Sélectionner le client](https://github.com/GauthB/Java-aout-2020/blob/master/Images/2.png)
+![Ajout d'un nouveau client](https://github.com/GauthB/Java-aout-2020/blob/master/Images/3.png)
+![Création de la facture](https://github.com/GauthB/Java-aout-2020/blob/master/Images/4.png)
+![Résumé](https://github.com/GauthB/Java-aout-2020/blob/master/Images/5.png)
