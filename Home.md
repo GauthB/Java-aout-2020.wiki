@@ -14,3 +14,5 @@ Il lui sera demandé d’encoder les données du client ainsi que les données d
 Le programme générera automatiquement la facture ou le devis en pdf.
 
 Les clients seront enregistrés dans une base de données pour pouvoir récupérer les données et ne pas devoir à chaque fois les encoder.
+
+Sur la page d'accueil, je peux également générer un Excel avec une liste de tous mes clients et toutes leurs informations.
