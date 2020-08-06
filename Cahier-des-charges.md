@@ -30,7 +30,7 @@
 ### 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
 * Le document se génère en PDF et s'enregistre.
 
-# User Stories
+# Bonus
 ### Listing clients
 J'ai ajouté un bouton qui permet de télécharger tout le listing clients avec toutes leurs informations qu'on dispose dans la base de données.
 Le gérant peut donc à  tout moment imprimer toutes les données facilement depuis le programme!
