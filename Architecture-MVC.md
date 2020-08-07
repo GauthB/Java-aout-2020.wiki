@@ -11,4 +11,17 @@
 
 `Cette classe prend en compte toutes les informations indispensables pour la formation du document à générer.`
 # View
+- Start
+
+
+- ClientsView
+
+
+- AjoutClients
+
+
+- Creation
+
+
+- Resume
 # Contrôleur 
