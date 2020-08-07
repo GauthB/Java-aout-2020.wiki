@@ -1,6 +1,9 @@
 ## 1. Choix devis/facture
 Le premier encadré permet de faire votre choix entre effectuer un devis ou une facture. Celui-ci sera afficher sur le PDF à la fin.
 
+## 1. Bis - Générer le listing client
+Il est possible de générer un Excel avec toutes les informations que l'on possède sur tous les clients.
+
 ## 2. Choix du client
 La deuxième partie présente une liste avec tous les clients dont l'entreprise a déjà collaboré, envoyé un devis ou encore fait une facture.
 L'entreprise pourra sélectionner le client souhaité dans cette liste pour ensuite faire sa facture/devis.
