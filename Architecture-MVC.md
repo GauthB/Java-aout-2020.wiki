@@ -1,5 +1,5 @@
 # Modele
-- ClientInfo
+- ClientInfo ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/ClientInfo.java))
 
 `Possède les informations du client à qui nous allons envoyer notre Facture/devis.`
 
