@@ -3,25 +3,25 @@
 
 `Possède les informations du client à qui nous allons envoyer notre Facture/devis.`
 
-- Description
+- Description ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Description.java))
 
 `Possède la quantité, la description et le prix de chaque élément que nous ajoutons au document.`
 
-- Document
+- Document ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Document.java))
 
 `Cette classe prend en compte toutes les informations indispensables pour la formation du document à générer.`
 # View
-- Start
+- Start ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Start.java))
 
 
-- ClientsView
+- ClientsView ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/ClientsView.java))
 
 
-- AjoutClients
+- AjoutClients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/AjoutClient.java))
 
 
-- Creation
+- Creation ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Creation.java))
 
 
-- Resume
+- Resume [+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Resume.java)
 # Contrôleur 
