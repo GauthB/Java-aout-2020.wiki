@@ -3,7 +3,7 @@
 ## 2. Vous pourrez ensuite télécharger le programme [generate_your_document](sd).
 Vous pouvez apercevoir des screens du programme [ici](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
-Ou apercevoir le Manuel d'utilisation.
+Ou apercevoir le Manuel d'utilisation [ci-dessous](https://github.com/GauthB/Java-aout-2020/wiki/Manuel-d'installation-&-d'utilisation#manuel-dutilisation).
 
 ***
 
