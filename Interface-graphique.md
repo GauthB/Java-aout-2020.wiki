@@ -28,3 +28,11 @@
 ![Résumé](https://github.com/GauthB/Java-aout-2020/blob/master/Images/resume.png)
 ### Erreur si vous générez le document sans calculer le total avant. (Le total doit se calculer avec le pourcentage de TVA que vous encodez.)
 ![Err Total](https://github.com/GauthB/Java-aout-2020/blob/master/Images/pasDeTotal.png)
+### La création du document s'est effectuée
+![new doc ok](https://github.com/GauthB/Java-aout-2020/blob/master/Images/NewDocumentOK.png) 
+
+## Document Excel
+### listing client
+![listing client excel](https://github.com/GauthB/Java-aout-2020/blob/master/Images/EXCListingClient.png)
+### nouveau document (Facture/Devis)
+![new doc axcel](https://github.com/GauthB/Java-aout-2020/blob/master/Images/EXCDocument.png)
