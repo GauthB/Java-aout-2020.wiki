@@ -15,7 +15,7 @@ Gauthier Bohyn
 * [Propreté du code](https://github.com/GauthB/Java-aout-2020/wiki/Propret%C3%A9-du-code)
 
 ## Documentation
-* [Manuel d'installation](https://github.com/GauthB/Java-aout-2020/wiki/Manuel-d'installation)
+* [Manuel d'installation & d'utilisation](https://github.com/GauthB/Java-aout-2020/wiki/Manuel-d'installation-&-d'utilisation)
 
 ## Bilan
 * [Conclusion sur le résultat obtenu](https://github.com/GauthB/Java-aout-2020/wiki/Conclusion-sur-le-r%C3%A9sultat-obtenu)
