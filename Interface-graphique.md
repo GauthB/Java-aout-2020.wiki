@@ -44,5 +44,5 @@
 ## Document Excel
 ### listing client
 ![listing client excel](https://github.com/GauthB/Java-aout-2020/blob/master/Images/EXCListingClient.png)
-### nouveau document (Facture/Devis)
+### Nouveau document (Facture/Devis)
 ![new doc axcel](https://github.com/GauthB/Java-aout-2020/blob/master/Images/EXCDocument.png)
