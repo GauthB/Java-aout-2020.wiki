@@ -13,22 +13,22 @@
 # View
 - Start ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Start.java))
 
-'Première vu où l'on décide de faire un devis ou facture. On peut également imprimer le listing clients'
+`Première vu où l'on décide de faire un devis ou facture. On peut également imprimer le listing clients`
 
 - ClientsView ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/ClientsView.java))
 
-'Vue où l'on sélectionne le client voulu ou il y a le moyenne d'ajouter un nouveau client également'
+`Vue où l'on sélectionne le client voulu ou il y a le moyenne d'ajouter un nouveau client également`
 
 - AjoutClients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/AjoutClient.java))
 
-'Formulaire pour ajouter les coordonnées d'un client à la base de données'
+`Formulaire pour ajouter les coordonnées d'un client à la base de données`
 
 - Creation ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Creation.java))
 
-'Cette vue permet d'introduire tous les produits ou la main d'oeuvre à facture (ou devis) au client.'
+`Cette vue permet d'introduire tous les produits ou la main d'oeuvre à facture (ou devis) au client.`
 
 - Resume [+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Resume.java)
 
-'Nous pouvons observer toutes les informations sur le document avant de le générer.'
+`Nous pouvons observer toutes les informations sur le document avant de le générer.`
 
 # Contrôleur 
