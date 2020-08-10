@@ -27,7 +27,7 @@
 
 `Cette vue permet d'introduire tous les produits ou la main d'oeuvre à facture (ou devis) au client.`
 
-- Resume [+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Resume.java)
+- Resume ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Resume.java))
 
 `Nous pouvons observer toutes les informations sur le document avant de le générer.`
 
@@ -35,12 +35,24 @@
 
 - Clients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Clients.java))
 
+`Cette classe permet d'effectuer toutes les requêtes ou autres via la base de données pour modifier ou observer les données des clients`
+
 - GeneratePdf ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/GeneratePdf.java))
+
+`La classe où se trouve la méthode nécessaire pour générer le document souhaité`
 
 - IntUtils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/IntUtils.java))
 
+`L'interface des méthodes utiles. Ce sont des méthodes que j'utilise par moment dans différentes classes.`
+
 - ListingClients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/ListingClients.java))
+
+`L'endroit où se trouve la méthode pour générer un listing total avec toutes les données des clients.`
 
 - Main ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Main.java))
 
+`La classe de départ, celle qui lancera par la suite la view.Start.java`
+
 - Utils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Utils.java))
+
+`La classe qui possède les 2 méthodes que j'utilise par moment dans différentes autres classes`
