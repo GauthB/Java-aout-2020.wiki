@@ -4,7 +4,9 @@
 - Le programme est facilement adaptable pour quelconques autres indépendants ou entreprise qui souhaitent l'utiliser.
 
 
-# Pistes d'amélioration
+# Pistes d'améliorations
 - La base de données est déjà développé pour les améliorations!
-  - Sauvegarder toutes les informations qu'on enregistre dans les devis ou les factures 
-- Le programme peut être améliorer et par la suite, le proposer aux clients de ma start-up
+  - Sauvegarder toutes les informations qu'on enregistre dans les devis ou les factures.
+  - Ajouter une deuxième partie au programme qui sera plus orienté vers la comptabilité.
+  - Pouvoir modifier les informations des clients si nous nous sommes trompés au paravant.
+- Le programme peut être amélioré et par la suite, le proposer aux clients de ma start-up.
