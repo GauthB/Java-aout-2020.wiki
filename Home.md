@@ -18,4 +18,4 @@ Sur la page d'accueil, je peux également générer un Excel avec une liste de t
 Ce programme sera facilement utilisable par de nombreux autres indépendant qui le souhaitera.
 
 Nous pourrons également par la suite améliorer ce programme si l'on désire.
-(Amélioration)
+([Améliorations](https://github.com/GauthB/Java-aout-2020/wiki/Points-forts-et-pistes-d'am%C3%A9lioration))
