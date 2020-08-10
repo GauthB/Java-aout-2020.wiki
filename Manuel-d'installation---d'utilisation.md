@@ -1,6 +1,6 @@
 # Manuel d'installation
-## En demandant au développeur d'ajuster le programme pour vous avec votre base de données et vos données de l'entreprise.
-## Vous pourrez ensuite télécharger le programme ci-joint.
+## 1. En demandant au développeur d'ajuster le programme pour vous avec votre base de données et vos données de l'entreprise.
+## 2. Vous pourrez ensuite télécharger le programme ci-joint.
 Vous pouvez apercevoir des screens du programme [ici](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
 Ou apercevoir le Manuel d'utilisation.
