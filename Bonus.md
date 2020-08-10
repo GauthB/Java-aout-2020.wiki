@@ -9,6 +9,9 @@ Si le client n'existe pas encore dans la base de données, il peut bien évideme
 
 Par la suite, la base de données peut servir à beaucoup plus! Imaginons que la base de données enregistre également toutes les factures et les devis réalisés durant le mois! Nous pourrons par la suite agrandir ce programme et pourquoi pas développer une extension du programme en ajoutant des fonctionnalité de comptable sachant que toutes les données s'enregistrer lors de l'encodage d'un nouveau document.
 
+
+Les tables nécessaires pour les améliorations sont déjà implémentées dans la base de données! (T Factures + Descriptions)
+
 ## 2. Utilisation par après (Clients)
 J'ai décidé de réaliser ce programme car je suis indépendant étudiant et sachant que je passe facilement du temps à faire des devis ou facture, un programme qui peut me le générer me ferrait gagner un temps précieux!
 
