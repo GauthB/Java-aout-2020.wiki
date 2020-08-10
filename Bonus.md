@@ -7,4 +7,6 @@ Il pourra tout simplement sélectionner un client déjà pré-enregistrer.
 
 Si le client n'existe pas encore dans la base de données, il peut bien évidement ajouter lui-même le client dans la db via un formulaire d'enregistrement!
 
+Par la suite, la base de données peut servir à beaucoup plus! Imaginons que la base de données enregistre également toutes les factures et les devis réalisés durant le mois! Nous pourrons par la suite agrandir ce programme et pourquoi pas développer une extension du programme en ajoutant des fonctionnalité de comptable sachant que toutes les données s'enregistrer lors de l'encodage d'un nouveau document.
+
 ## 2. Utilisation par après
