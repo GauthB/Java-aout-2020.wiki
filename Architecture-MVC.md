@@ -32,3 +32,15 @@
 `Nous pouvons observer toutes les informations sur le document avant de le générer.`
 
 # Contrôleur 
+
+- Clients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Clients.java))
+
+- GeneratePdf ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/GeneratePdf.java))
+
+- IntUtils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/IntUtils.java))
+
+- ListingClients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/ListingClients.java))
+
+- Main ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Main.java))
+
+- Utils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Utils.java))
