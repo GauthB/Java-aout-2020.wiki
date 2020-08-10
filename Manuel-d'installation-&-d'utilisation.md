@@ -1,6 +1,6 @@
 # Manuel d'installation
 ## 1. En demandant au développeur d'ajuster le programme pour vous avec votre base de données et vos données de l'entreprise.
-## 2. Vous pourrez ensuite télécharger le programme [generate_your_document](sd).
+## 2. Vous pourrez ensuite télécharger le programme [generate_your_document](https://github.com/GauthB/Java-aout-2020/raw/master/generate_your_document.jar).
 Vous pouvez apercevoir des screens du programme [ici](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
 Ou apercevoir le Manuel d'utilisation [ci-dessous](https://github.com/GauthB/Java-aout-2020/wiki/Manuel-d'installation-&-d'utilisation#manuel-dutilisation).
