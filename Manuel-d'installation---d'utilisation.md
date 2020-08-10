@@ -1,9 +1,11 @@
 # Manuel d'installation
 ## 1. En demandant au développeur d'ajuster le programme pour vous avec votre base de données et vos données de l'entreprise.
-## 2. Vous pourrez ensuite télécharger le programme ci-joint.
+## 2. Vous pourrez ensuite télécharger le programme [generate_your_document](sd).
 Vous pouvez apercevoir des screens du programme [ici](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
 Ou apercevoir le Manuel d'utilisation.
+
+***
 
 # Manuel d'utilisation
 ## 1. Choix devis/facture
@@ -37,3 +39,36 @@ Si tout parait correct, il pourra ensuite générer le document.
 
 ## 6. création de la facture 
 
+
+***
+
+## Des problèmes en exécutant le programme?
+### Problèmes de java JDK?
+Vous devez télécharger la version de java JDK sur votre pc! Cela n'influencera aucun changement à votre ordinateur, pas de panique!
+
+Voici le lien où vous trouverez le java JDK:
+[Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+1. Java SE Development Kit 8u191
+1. Acceptez _"Accept license agreement"_ (Prenez la version correspondante à votre ordinateur)
+1. Exécutez le fichier téléchargé et installez java JDK
+
+Après toutes ses étapes, vous pourrez lancer le programme correctement!
+
+### Problèmes de sécurité sur Mac?
+`Impossible d’ouvrir « generate_your_document.jar », car cette app provient d’un développeur non identifié sans doute.`
+
+1. Préférences système
+1. Sécurité et confidentialité
+1. Général
+1. Ouvrir quand même (En bas à droite)
+1. Ouvrir
+
+### Problèmes de sécurité sur Windows?
+
+`Ce type de fichier risque d'endommager votre ordinateur. `
+`Voulez-vous vraiment enregistrer `generate_your_documentjar?`
+
+Ne vous inquiétez pas!
+
+`Enregistrez` le quand même! 
