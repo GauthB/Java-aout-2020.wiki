@@ -1,10 +1,10 @@
 # User Stories
 
-### 1. La première interface permet de sélectionner si il s'agit d'une facture ou d'un devis.
+### 1. Le client veut une première interface qui permet de sélectionner si il s'agit d'une facture ou d'un devis.
 * Interface de bienvenue 
 * Deux boutons (Devis/facture)
 
-### 2. Le client veut une interface pour pouvoir sélectionner un client existant .
+### 2. Le client veut ensuite une interface pour pouvoir sélectionner un client existant .
 * Liste déroulante avec tous les clients qui existe dans la base de données.
 * Un bouton pour pouvoir ajouter un client à la base de données si le client n'existe pas encore.
 * Si il clique sur un client dans la liste déroulante, il sera directement dirigé vers la page suivante.
@@ -24,8 +24,15 @@
   * Commentaire
   * Prix
 
-### 5. Éventuellement, un page qui montre tous les détails avant de créer la facture ou le devis définitivement.
+### 5. Le client veut une page qui montre tous les détails et qui résume le document avant de créer la facture ou le devis définitivement.
 * Une interface qui résume toutes les informations qui apparaitront sur la facture ou le devis.
+  * date
+  * données du clients
+  * les descriptions que l'on facture
+  * le pourcentage de la TVA
+  * total htva
+  * total tva
+  * total tva compris
 
 ### 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
 * Le document se génère en PDF et s'enregistre.
