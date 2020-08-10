@@ -1,3 +1,11 @@
+# Manuel d'installation
+## En demandant au développeur d'ajuster le programme pour vous avec votre base de données et vos données de l'entreprise.
+## Vous pourrez ensuite télécharger le programme ci-joint.
+Vous pouvez apercevoir des screens du programme [ici](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
+
+Ou apercevoir le Manuel d'utilisation.
+
+# Manuel d'utilisation
 ## 1. Choix devis/facture
 Le premier encadré permet de faire votre choix entre effectuer un devis ou une facture. Celui-ci sera afficher sur le PDF à la fin.
 
@@ -28,3 +36,4 @@ Le résumé permet d'effectuer une dernière vérification avant de télécharge
 Si tout parait correct, il pourra ensuite générer le document.
 
 ## 6. création de la facture 
+
