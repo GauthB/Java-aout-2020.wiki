@@ -7,7 +7,11 @@ Si le nom est vide, vous serez redirigé vers la sélection des client et aucun 
 ## 3. Ajout description, il faut des valeurs correctes
 Pour ajouter une description, la quantité doit être un chiffre, la description est un text et le prix doit forcement être un chiffre aussi. Si les conditions ne sont pas respectée, il y aura également un message d'erreur en vous l'indiquant.
 
-## 4. Calculer le prix total avant de générer la facture
+## 4. Si le document est vide
+Lors de l'encodage des descriptions, vous ne saurez pas appuyer sur le bouton "fin" si vous n'avez encodé aucune valeur dans le tableau avec toutes les informations à facturer. (Ou à noter dans le devis)
+
+
+## 5. Calculer le prix total avant de générer la facture
 Pour pouvoir générer le document à la fin, vous êtes obligé d'effectuer le total de la facture et encoder un pourcentage de TVA. 
 Le pourcentage de TVA sera prédéfini sur 21%
 
