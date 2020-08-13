@@ -11,4 +11,6 @@ Pour ajouter une description, la quantité doit être un chiffre, la description
 Pour pouvoir générer le document à la fin, vous êtes obligé d'effectuer le total de la facture et encoder un pourcentage de TVA. 
 Le pourcentage de TVA sera prédéfini sur 21%
 
+***
+
 # Tous les screens pour mieux comprendre les messages d'erreurs sont illustrés [ci-joint](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
