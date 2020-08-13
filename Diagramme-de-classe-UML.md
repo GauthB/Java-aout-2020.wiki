@@ -8,7 +8,11 @@ Les tables "factures" et "descriptions" ne sont pas utilisées dans ce projet ma
 ***
 
 # UML Java
+## UML Complet
 
+![uml all](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/UMLall.png)
+## UML par partie
+### j'ai décidé d'également le mettre par partie pour que cela soit plus grand et plus clair pour lire.
 ![controller](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/controller.png)
 ![model](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/model.png)
 ![test](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/test.png)
