@@ -1,5 +1,8 @@
 # Gestion des erreurs dans le code.
 
+
+***
+
 # Gestion des 'erreurs' dans le programme sur l'interface graphique.
 ## 1. Tester si le programme est bien connecté à la base de données lors du choix facture/devis.
 Lors de la sélection du document, j'effectue une vérification si la connexion à la base de données a été correctement effectuée. Si ce n'est pas le cas, vous ne serez pas aller plus loin dans le programme.
