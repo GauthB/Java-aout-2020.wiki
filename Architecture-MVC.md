@@ -68,6 +68,6 @@
 
 # Tests 
 
-- TestDb ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/testDb.java))
+- TestDb ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/tests/testDb.java))
 
 `Cette classe permet d'effectuer un test de connexion à la base de données et également faire une requête vers la db.`
