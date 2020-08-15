@@ -1,4 +1,9 @@
 # Gestion des erreurs dans le code.
+## SQLExceptions
+Cette exeption est utilisée lorsque je communique avec la base de données.
+J'ai eu tous mes renseignements sur le site de [Oracle](https://docs.oracle.com/javase/tutorial/jdbc/basics/sqlexception.html).
+
+Voici un exemple: [lien](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/DbConnect.java)
 
 
 ***
