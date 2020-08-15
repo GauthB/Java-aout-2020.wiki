@@ -3,6 +3,7 @@
 ### 1. Le client veut une première interface qui permet de sélectionner si il s'agit d'une facture ou d'un devis.
 * Interface de bienvenue 
 * Deux boutons (Devis/facture)
+* Imprimer listing client ([Bonus](https://github.com/GauthB/Java-aout-2020/wiki/Cahier-des-charges#bonus))
 
 ### 2. Le client veut ensuite une interface pour pouvoir sélectionner un client existant .
 * Liste déroulante avec tous les clients qui existe dans la base de données.
@@ -18,11 +19,12 @@
   * Numéro de téléphone
 * Bouton enregistrer qui dirige automatiquement vers la liste déroulante qui est à jour avec le nouveau client.
 
-### 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité.
+### 4. Il faut ensuite une interface pour pouvoir encoder la quantité, la description du travail et le prix à l’unité htva.
 * 3 champs:
   * Quantité
   * Commentaire
   * Prix
+* Pouvoir supprimer une ligne
 
 ### 5. Le client veut une page qui montre tous les détails et qui résume le document avant de créer la facture ou le devis définitivement.
 * Une interface qui résume toutes les informations qui apparaitront sur la facture ou le devis.
@@ -40,4 +42,4 @@
 # Bonus
 ### Listing clients
 J'ai ajouté un bouton qui permet de télécharger tout le listing clients avec toutes leurs informations qu'on dispose dans la base de données.
-Le gérant peut donc à  tout moment imprimer toutes les données facilement depuis le programme!
+Le gérant peut donc à tout moment imprimer toutes les données facilement depuis le programme!
