@@ -3,6 +3,14 @@
 
 `Possède les informations du client à qui nous allons envoyer notre Facture/devis.`
 
+- Personne ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Personne.java))
+
+`Possède les informations de base des clients et de l'administrateur.`
+
+- Administrateur ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Administrateur.java))
+
+`Cette classe n'est pas encore utilisée dans le projet mais elle a déjà été implémenter pour bien montrer l'utilité de l'héritage ou pour les améliorations dans le futur.`
+
 - Description ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Description.java))
 
 `Possède la quantité, la description et le prix de chaque élément que nous ajoutons au document.`
