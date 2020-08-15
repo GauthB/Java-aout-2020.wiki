@@ -48,7 +48,7 @@
   * total tva
   * total tva compris
 
-### 6. Pour finir, un bouton qui générera un pdf avec la facture ou le devis qui sera automatiquement créé.
+### 6. Pour finir, un bouton qui générera un Excel avec la facture ou le devis qui sera automatiquement créé.
 * Le document se génère en Excel et s'enregistre.
 
 # Bonus
