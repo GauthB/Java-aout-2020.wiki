@@ -19,7 +19,8 @@ L'extension se trouve sur `Obeo Marketplace`.
 
 - J'ai utilisé une interface 'IntUtils' qui sont deux méthodes que j'utilise à plusieurs endroits.
 - J'ai également utilisé de l'héritage. L'héritage est utilisé entre les tables administrateurs-personnes-clientsInfo.
-  - cela signifie qu'une personne est soit un client ou un administrateur. ce qui se trouve dans Personne sont les données que l'administrateur et les clients ont en commun!
+  - Cela signifie qu'une personne est soit un client ou un administrateur. ce qui se trouve dans Personne sont les données que l'administrateur et les clients ont en commun!
+- Nous pouvons également apercevoir que toutes les variables sont en 'private' car les variable appartient à leur classe. Pour récupérer une variable ou la modifier, il faudra passer par un getter ou setter.
 
 
 ## UML par partie
