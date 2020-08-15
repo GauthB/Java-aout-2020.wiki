@@ -30,6 +30,10 @@ le contrôleur : il gère l'interface entre le modèle et le client. Il va inter
 
 `L'interface des méthodes utiles. Ce sont des méthodes que j'utilise par moment dans différentes classes.`
 
+- DbConnect ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/DbConnect.java))
+
+`Cette classe permet la connexion à la base de données, d'effectuer toutes les requêtes ou autres pour modifier ou observer les données des clients`
+
 # View
 - Start ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Start.java))
 
@@ -52,10 +56,6 @@ le contrôleur : il gère l'interface entre le modèle et le client. Il va inter
 `Nous pouvons observer toutes les informations sur le document avant de le générer.`
 
 # Contrôleur 
-
-- Clients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Clients.java))
-
-`Cette classe permet d'effectuer toutes les requêtes ou autres via la base de données pour modifier ou observer les données des clients`
 
 - GeneratePdf ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/GeneratePdf.java))
 
