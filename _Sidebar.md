@@ -1,12 +1,12 @@
 Gauthier Bohyn
 
-## Analyse et conception
-* [Description](https://github.com/GauthB/Java-aout-2020/wiki)
-* [Cahier des charges - Bonus](https://github.com/GauthB/Java-aout-2020/wiki/Cahier-des-charges)
-* [Diagramme UML](https://github.com/GauthB/Java-aout-2020/wiki/Diagramme-de-classe-UML)
-* [Architecture MVC](https://github.com/GauthB/Java-aout-2020/wiki/Architecture-MVC)
-* [Collection](https://github.com/GauthB/Java-aout-2020/wiki/Collection)
-* [Interface graphique](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
+## A. Analyse et conception
+* [A.1 Description](https://github.com/GauthB/Java-aout-2020/wiki)
+* [A.2 Cahier des charges - Bonus](https://github.com/GauthB/Java-aout-2020/wiki/Cahier-des-charges)
+* [A.3-4 Diagramme UML](https://github.com/GauthB/Java-aout-2020/wiki/Diagramme-de-classe-UML)
+* [A.5 Architecture MVC](https://github.com/GauthB/Java-aout-2020/wiki/Architecture-MVC)
+* [A.6 Collection](https://github.com/GauthB/Java-aout-2020/wiki/Collection)
+* [A.7 Interface graphique](https://github.com/GauthB/Java-aout-2020/wiki/Interface-graphique)
 
 ## Implémentation et robustesse
 * [Gestion des erreurs](https://github.com/GauthB/Java-aout-2020/wiki/Gestion-des-erreurs)
