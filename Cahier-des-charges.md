@@ -1,6 +1,8 @@
 # User Stories
 
 ### 1. Le client veut une première interface qui permet de sélectionner si il s'agit d'une facture ou d'un devis.
+- Pré-requis
+  - Classe document pour ajouter le statut 'facture' ou 'devis'
 * Interface de bienvenue 
 * Deux boutons (Devis/facture)
 * Imprimer listing client ([Bonus](https://github.com/GauthB/Java-aout-2020/wiki/Cahier-des-charges#bonus))
