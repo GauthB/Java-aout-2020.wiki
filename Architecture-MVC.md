@@ -65,3 +65,9 @@
 - Utils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/Utils.java))
 
 `La classe qui possède les 2 méthodes que j'utilise par moment dans différentes autres classes`
+
+# Tests 
+
+- TestDb ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/testDb.java))
+
+`Cette classe permet d'effectuer un test de connexion à la base de données et également faire une requête vers la db.`
