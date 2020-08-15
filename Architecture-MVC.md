@@ -10,6 +10,11 @@
 - Document ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/model/Document.java))
 
 `Cette classe prend en compte toutes les informations indispensables pour la formation du document à générer.`
+
+- IntUtils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/IntUtils.java))
+
+`L'interface des méthodes utiles. Ce sont des méthodes que j'utilise par moment dans différentes classes.`
+
 # View
 - Start ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/view/Start.java))
 
@@ -40,10 +45,6 @@
 - GeneratePdf ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/GeneratePdf.java))
 
 `La classe où se trouve la méthode nécessaire pour générer le document souhaité`
-
-- IntUtils ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/IntUtils.java))
-
-`L'interface des méthodes utiles. Ce sont des méthodes que j'utilise par moment dans différentes classes.`
 
 - ListingClients ([+](https://github.com/GauthB/Java-aout-2020/blob/master/src/controller/ListingClients.java))
 
