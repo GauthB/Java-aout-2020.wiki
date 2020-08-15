@@ -17,6 +17,11 @@ L'extension se trouve sur `Obeo Marketplace`.
 [Source](https://marcautran.developpez.com/tutoriels/eclipse/uml-designer/)
 ![uml all](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/UMLall.png)
 
+- J'ai utilisé une interface 'IntUtils' qui sont deux méthodes que j'utilise à plusieurs endroits.
+- J'ai également utilisé de l'héritage. L'héritage est utilisé entre les tables administrateurs-personnes-clientsInfo.
+  - cela signifie qu'une personne est soit un client ou un administrateur. ce qui se trouve dans Personne sont les données que l'administrateur et les clients ont en commun!
+
+
 ## UML par partie
 ### j'ai également décidé de mettre par partie pour que cela soit plus grand et plus clair à lire.
 ![controller](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/controller.png)
