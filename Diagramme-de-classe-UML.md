@@ -22,10 +22,3 @@ L'extension se trouve sur `Obeo Marketplace`.
   - Cela signifie qu'une personne est soit un client ou un administrateur. Ce qui se trouve dans Personne sont les données que l'administrateur et les clients ont en commun!
 - Nous pouvons également apercevoir que toutes les variables sont en 'private' car les variables appartient à leur classe. Pour récupérer une variable ou la modifier, il faudra passer par un getter ou setter.
 
-
-## UML par partie
-### j'ai également décidé de mettre par partie pour que cela soit plus grand et plus clair à lire.
-![controller](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/controller.png)
-![model](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/model.png)
-![test](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/test.png)
-![View](https://github.com/GauthB/Java-aout-2020/blob/master/Images/UML/view.png)
